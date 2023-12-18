@@ -17,4 +17,4 @@
 * apropos: display appropriate commands
 * whatis: display one-line manual page description
 * info: work as man command, but offers a general view of the linux documentation.
-* alias: this command is used to create our own commands, like creating a command that makes a curl request, also can be used to list all available alias commands in ouy system.
+* alias: this command is used to create our own commands, like creating a command that makes a curl request, also can be used to list all available alias commands in out system.
