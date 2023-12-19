@@ -21,3 +21,8 @@
 * cat: concatenate and print files -- This command is used to print standard input in standard output example: we wan to print in the terminal the content of the data.csv file, so the standard input in this case is the data.csv file and the standard output which the cat command sends the content of the data.csv file is the same terminal.
 * sort: sort the content of a standard input into standard output -- you can use this command to sort the content of a file data.txt to standard input (the same terminal).
 * uniq: remove duplicate lines in an input file -- this command is used to remove duplicate data in a standard input (file), to remove the duplicate lines, these lines needs to be sorted because remove only adjacent elements, this command send the result by default to standard output.   
+* wc: prints the number of lines, words and size of the given standard input, that can be the output of another command or a file.
+* grep: search in the standard input for the given regular expressions. With grep you can find text patterns in a file.
+* head: with this command you can view the head of a standard input like a file, by default the head command display the first 10 lines of the input.
+* tail: with this command you can view the tail of a stdin like a file, by default the tail command displays only the last ten lines, another interesting thing about this command is that you can view in real time when more data is added to the file with the -f option.
+* tee: copies stdin to stdout, normally this command is used to debug the intermediate steps in a pipeline because you can use the command to copy the input from another command and save this input into a file before send this input to another command. 
