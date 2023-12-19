@@ -18,3 +18,6 @@
 * whatis: display one-line manual page description
 * info: work as man command, but offers a general view of the linux documentation.
 * alias: this command is used to create our own commands, like creating a command that makes a curl request, also can be used to list all available alias commands in out system.
+* cat: concatenate and print files -- This command is used to print standard input in standard output example: we wan to print in the terminal the content of the data.csv file, so the standard input in this case is the data.csv file and the standard output which the cat command sends the content of the data.csv file is the same terminal.
+* sort: sort the content of a standard input into standard output -- you can use this command to sort the content of a file data.txt to standard input (the same terminal).
+* uniq: remove duplicate lines in an input file -- this command is used to remove duplicate data in a standard input (file), to remove the duplicate lines, these lines needs to be sorted because remove only adjacent elements, this command send the result by default to standard output.   
