@@ -26,3 +26,13 @@
 * head: with this command you can view the head of a standard input like a file, by default the head command display the first 10 lines of the input.
 * tail: with this command you can view the tail of a stdin like a file, by default the tail command displays only the last ten lines, another interesting thing about this command is that you can view in real time when more data is added to the file with the -f option.
 * tee: copies stdin to stdout, normally this command is used to debug the intermediate steps in a pipeline because you can use the command to copy the input from another command and save this input into a file before send this input to another command. 
+* history: show the history of commands insert in the shell, by default bash store the last 1000 commands inserted in this file.
+* clear: clean the current screen to delete the old text in the terminal.
+* id:
+* chmod:
+* umask:
+* su:
+* sudo:
+* chown:
+* chgrp:
+* passed: 
