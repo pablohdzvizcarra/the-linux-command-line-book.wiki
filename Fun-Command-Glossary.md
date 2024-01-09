@@ -44,4 +44,6 @@
 * ip: this command interacts with the kernel approaching the full range of networks features that modern Linux has, it's a multipurpose network configuration tool.
 * netstat: this command is used to examine various network settings and statistics.
 * ftp: command used to create a FTP (File Transfer Protocol) session with a server to download files.
-* wget: this command is used to download files from the internet. 
+* wget: this command is used to download files from the internet.
+* ssh: creates a Secure Shell connection with the server.
+* scp: secure copy, copy files from a remote system to the local host with a secure connection. 
