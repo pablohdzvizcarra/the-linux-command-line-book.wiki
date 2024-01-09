@@ -35,4 +35,13 @@
 * sudo:
 * chown:
 * chgrp:
-* passed: 
+* passed:
+
+## Networking
+
+* ping: This command is a tool for checking the network connectivity with a server. It works by sending a special packet, called ICMP ECHO_REQUEST, to the operating system and waiting for a response.
+* traceroute: List all the traffic required to get from the local system to the host.
+* ip: this command interacts with the kernel approaching the full range of networks features that modern Linux has, it's a multipurpose network configuration tool.
+* netstat: this command is used to examine various network settings and statistics.
+* ftp: command used to create a FTP (File Transfer Protocol) session with a server to download files.
+* wget: this command is used to download files from the internet. 
