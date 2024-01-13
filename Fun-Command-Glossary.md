@@ -48,3 +48,8 @@
 * ssh: creates a Secure Shell connection with the server.
 * scp: secure copy, copy files from a remote system to the local host with a secure connection.
 * sftp: works like the ftp command but creating a secure tunnel between the client and the server. This command doesn't require that the remote server has a FTP server installed, this command interacts with the SSH server installed in the remote server.  
+
+## Search Files
+
+* locate: search for files in the pathnames database, this command can be used with regular expressions.
+* find:  
